@@ -239,7 +239,12 @@ h1.sx::after{-webkit-text-fill-color:#ff2d6a;color:#ff2d6a;animation:sx-rgb2 3.2
 <a class="pn-back" href="./">← retour à la bêta</a>
 <span class="sx-tag">// Journal des transmissions</span>
 <h1 class="sx" data-text="Patch notes">Patch notes</h1>
-<p class="lead">Tout ce qui a changé dans Rose depuis l’ouverture de la bêta, version par version. Version en ligne : <strong>Rose <span class="rv">2.3.17</span></strong>, elle se met à jour toute seule.</p>
+<p class="lead">Tout ce qui a changé dans Rose depuis l’ouverture de la bêta, version par version. Version en ligne : <strong>Rose <span class="rv">2.3.18</span></strong>, elle se met à jour toute seule.</p>
+<section class="card pn"><h2>Rose 2.3.18 <span class="pn-date">29 novembre</span></h2><h3 class="pn-h pn-hc">Corrigé</h3><ul class="news pn-c">
+<li><strong>Contrôle à distance</strong> : quand tu touches près d'un bord ou de la barre des tâches, Rose ne sort plus de l'écran pour aller cliquer.</li>
+<li><strong>Jamais perdue</strong> : si Rose se retrouve quand même hors de tes écrans, elle revient toute seule.</li>
+<li><strong>Toujours devant</strong> : un lecteur vidéo, un jeu ou un overlay ne peut plus passer par-dessus Rose.</li>
+</ul></section>
 <section class="card pn"><h2>Rose 2.3.17 <span class="pn-date">28 novembre</span></h2><h3 class="pn-h pn-hc">Corrigé</h3><ul class="news pn-c">
 <li><strong>Micro</strong> : le réglage auto ne fait plus le yo-yo. Un clic de clavier ou un choc sur le bureau ne rend plus ta voix trop faible, et ta voix ne sature plus : Rose t'entend et te comprend beaucoup mieux.</li>
 <li><strong>Toujours devant</strong> : si une appli faisait passer Rose derrière tes fenêtres, elle se remet devant toute seule.</li>
@@ -468,8 +473,8 @@ h1.sx::after{-webkit-text-fill-color:#ff2d6a;color:#ff2d6a;animation:sx-rgb2 3.2
     raf = requestAnimationFrame(sky);
     // texte du terminal
     var term = g.querySelector('.sx-term');
-    var TL = ['ROSE-OS v' + (window.ROSE_V || '2.3.17') + '  —  (c) 2026', '', 'Test mémoire ........ 640K OK', 'Chargement de ROSE .. OK',
-              'Canal ............... BÊTA SECRÈTE', 'Invitation .......... jeune rose ✓', 'Mise à jour ......... ' + (window.ROSE_V || '2.3.17'), '', '> acceder_a_la_beta'];
+    var TL = ['ROSE-OS v' + (window.ROSE_V || '2.3.18') + '  —  (c) 2026', '', 'Test mémoire ........ 640K OK', 'Chargement de ROSE .. OK',
+              'Canal ............... BÊTA SECRÈTE', 'Invitation .......... jeune rose ✓', 'Mise à jour ......... ' + (window.ROSE_V || '2.3.18'), '', '> acceder_a_la_beta'];
     var full = TL.join('\n'), n = 0, closed = false;
     var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'sx-enter da-keep'; btn.textContent = '[ ENTRER DANS LA BÊTA ]';
     var hint = document.createElement('span'); hint.className = 'sx-hint'; hint.textContent = 'clique sur le bouton  ▶';
