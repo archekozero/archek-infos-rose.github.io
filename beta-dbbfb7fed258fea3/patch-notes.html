@@ -239,7 +239,14 @@ h1.sx::after{-webkit-text-fill-color:#ff2d6a;color:#ff2d6a;animation:sx-rgb2 3.2
 <a class="pn-back" href="./">← retour à la bêta</a>
 <span class="sx-tag">// Journal des transmissions</span>
 <h1 class="sx" data-text="Patch notes">Patch notes</h1>
-<p class="lead">Tout ce qui a changé dans Rose depuis l’ouverture de la bêta, version par version. Version en ligne : <strong>Rose <span class="rv">2.3.18</span></strong>, elle se met à jour toute seule.</p>
+<p class="lead">Tout ce qui a changé dans Rose depuis l’ouverture de la bêta, version par version. Version en ligne : <strong>Rose <span class="rv">2.3.19</span></strong>, elle se met à jour toute seule.</p>
+<section class="card pn"><h2>Rose 2.3.19 <span class="pn-date">4 décembre</span></h2><h3 class="pn-h pn-hc">Nouveautés</h3><ul class="news pn-c">
+<li><strong>« Ne pas déranger » automatique en vidéo</strong> : dès qu'une vidéo se lance (YouTube, Netflix, VLC…), Rose file dans un coin, assise et discrète, et n'en bouge plus. L'observation de l'écran (100 % locale, rien n'est envoyé) est maintenant active par défaut.</li>
+<li><strong>Pauses toutes les 25 minutes</strong> : après 25 min de travail, Rose te propose une petite pause, façon Pomodoro. Le compteur ne tourne que quand tu travailles vraiment (pas pendant une vidéo ni si tu t'absentes).</li>
+<li><strong>Barre de téléchargement</strong> : quand Rose télécharge une mise à jour, une barre de progression s'affiche.</li>
+</ul><h3 class="pn-h pn-hc">Corrigé</h3><ul class="news pn-c">
+<li><strong>Toujours devant</strong> : Rose repasse devant même quand une fenêtre normale la recouvre (plus seulement les fenêtres « toujours au premier plan »). Elle laisse tranquille l'écran de verrouillage et les menus système.</li>
+</ul></section>
 <section class="card pn"><h2>Rose 2.3.18 <span class="pn-date">29 novembre</span></h2><h3 class="pn-h pn-hc">Corrigé</h3><ul class="news pn-c">
 <li><strong>Contrôle à distance</strong> : quand tu touches près d'un bord ou de la barre des tâches, Rose ne sort plus de l'écran pour aller cliquer.</li>
 <li><strong>Jamais perdue</strong> : si Rose se retrouve quand même hors de tes écrans, elle revient toute seule.</li>
@@ -473,8 +480,8 @@ h1.sx::after{-webkit-text-fill-color:#ff2d6a;color:#ff2d6a;animation:sx-rgb2 3.2
     raf = requestAnimationFrame(sky);
     // texte du terminal
     var term = g.querySelector('.sx-term');
-    var TL = ['ROSE-OS v' + (window.ROSE_V || '2.3.18') + '  —  (c) 2026', '', 'Test mémoire ........ 640K OK', 'Chargement de ROSE .. OK',
-              'Canal ............... BÊTA SECRÈTE', 'Invitation .......... jeune rose ✓', 'Mise à jour ......... ' + (window.ROSE_V || '2.3.18'), '', '> acceder_a_la_beta'];
+    var TL = ['ROSE-OS v' + (window.ROSE_V || '2.3.19') + '  —  (c) 2026', '', 'Test mémoire ........ 640K OK', 'Chargement de ROSE .. OK',
+              'Canal ............... BÊTA SECRÈTE', 'Invitation .......... jeune rose ✓', 'Mise à jour ......... ' + (window.ROSE_V || '2.3.19'), '', '> acceder_a_la_beta'];
     var full = TL.join('\n'), n = 0, closed = false;
     var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'sx-enter da-keep'; btn.textContent = '[ ENTRER DANS LA BÊTA ]';
     var hint = document.createElement('span'); hint.className = 'sx-hint'; hint.textContent = 'clique sur le bouton  ▶';
