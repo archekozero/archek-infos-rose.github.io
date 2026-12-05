@@ -240,6 +240,10 @@ h1.sx::after{-webkit-text-fill-color:#ff2d6a;color:#ff2d6a;animation:sx-rgb2 3.2
 <span class="sx-tag">// Journal des transmissions</span>
 <h1 class="sx" data-text="Patch notes">Patch notes</h1>
 <p class="lead">Tout ce qui a changé dans Rose depuis l’ouverture de la bêta, version par version. Version en ligne : <strong>Rose <span class="rv">2.3.19</span></strong>, elle se met à jour toute seule.</p>
+<section class="card pn"><h2>Rose 2.3.21 <span class="pn-date">5 décembre</span></h2><h3 class="pn-h pn-hc">Nouveautés</h3><ul class="news pn-c">
+<li><strong>Pomodoro à la voix</strong> : dis « Rose, mode concentration » (ou « lance une concentration », « mode travail ») pour démarrer une session de 25 minutes. « pomodoro » n'était pas reconnu à l'oral (mot que le modèle vocal français ne connaît pas) ; ces formules, oui.</li>
+<li><strong>Minuteur dans la barre d'état</strong> : le décompte de concentration s'affiche maintenant sous ton état, directement dans la barre en haut (plus de petite fenêtre qui flotte par-dessus tout).</li>
+</ul></section>
 <section class="card pn"><h2>Rose 2.3.20 <span class="pn-date">5 décembre</span></h2><h3 class="pn-h pn-hc">Nouveautés</h3><ul class="news pn-c">
 <li><strong>Tenues de saison</strong> : Rose change de tenue selon la saison — printemps (robe verte, couronne de fleurs), été (robe turquoise), automne (robe rouille, feuilles), Halloween fin octobre (robe violette) — et Noël reste en décembre. Ça se fait tout seul, ou à la voix : « mets ta tenue de printemps / d'été / d'automne / d'Halloween », « tenue de saison automatique », « tenue normale ».</li>
 <li><strong>Elle lit, traduit et résume</strong> : surligne un texte n'importe où, puis « lis la sélection » (elle te le lit à voix haute), « traduis la sélection » (aussi en anglais, espagnol, allemand, italien, japonais) ou « résume ce texte ».</li>
@@ -486,8 +490,8 @@ h1.sx::after{-webkit-text-fill-color:#ff2d6a;color:#ff2d6a;animation:sx-rgb2 3.2
     raf = requestAnimationFrame(sky);
     // texte du terminal
     var term = g.querySelector('.sx-term');
-    var TL = ['ROSE-OS v' + (window.ROSE_V || '2.3.20') + '  —  (c) 2026', '', 'Test mémoire ........ 640K OK', 'Chargement de ROSE .. OK',
-              'Canal ............... BÊTA SECRÈTE', 'Invitation .......... jeune rose ✓', 'Mise à jour ......... ' + (window.ROSE_V || '2.3.20'), '', '> acceder_a_la_beta'];
+    var TL = ['ROSE-OS v' + (window.ROSE_V || '2.3.21') + '  —  (c) 2026', '', 'Test mémoire ........ 640K OK', 'Chargement de ROSE .. OK',
+              'Canal ............... BÊTA SECRÈTE', 'Invitation .......... jeune rose ✓', 'Mise à jour ......... ' + (window.ROSE_V || '2.3.21'), '', '> acceder_a_la_beta'];
     var full = TL.join('\n'), n = 0, closed = false;
     var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'sx-enter da-keep'; btn.textContent = '[ ENTRER DANS LA BÊTA ]';
     var hint = document.createElement('span'); hint.className = 'sx-hint'; hint.textContent = 'clique sur le bouton  ▶';
