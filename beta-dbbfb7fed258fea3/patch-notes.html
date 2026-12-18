@@ -239,7 +239,16 @@ h1.sx::after{-webkit-text-fill-color:#ff2d6a;color:#ff2d6a;animation:sx-rgb2 3.2
 <a class="pn-back" href="./">← retour à la bêta</a>
 <span class="sx-tag">// Journal des transmissions</span>
 <h1 class="sx" data-text="Patch notes">Patch notes</h1>
-<p class="lead">Tout ce qui a changé dans Rose depuis l’ouverture de la bêta, version par version. Version en ligne : <strong>Rose <span class="rv">2.3.19</span></strong>, elle se met à jour toute seule.</p>
+<p class="lead">Tout ce qui a changé dans Rose depuis l’ouverture de la bêta, version par version. Version en ligne : <strong>Rose <span class="rv">2.3.23</span></strong>, elle se met à jour toute seule.</p>
+<section class="card pn"><h2>Rose 2.3.23 <span class="pn-date">18 décembre</span></h2><h3 class="pn-h pn-hc">Nouveautés</h3><ul class="news pn-c">
+<li><strong>Son cerveau s’installe tout seul</strong> : à l’installation (ou juste après cette mise à jour), Rose te demande « Tu veux que j’installe mon cerveau ? ». Oui : elle télécharge Ollama sur son site officiel, vérifie qu’il est bien signé, l’installe sans rien te demander, choisit le modèle adapté à ton PC et se règle dessus, avec une barre de progression. Ensuite elle répond à tes questions même sans internet, gratuitement, et rien ne sort de ton PC. Tu as dit non ? Dis « Rose, installe ton cerveau » quand tu veux (6 Go de libre conseillés).</li>
+<li><strong>Mode expert</strong> : « Rose, mode expert » ouvre une fenêtre pour discuter avec elle, avec un bouton Copier sur ses réponses.</li>
+<li><strong>Elle écrit pour toi</strong> : clique où tu veux écrire, puis « Rose, écris bonjour à tous » (ou « tape… », « dicte… »). Le texte s’écrit tout seul, accents compris.</li>
+<li><strong>Copier, couper, ranger</strong> : « copie ça », « coupe ça », « colle » ; « copie le dossier Photos sur la clé », « déplace le fichier rapport dans Documents » (elle demande confirmation avant de déplacer).</li>
+<li><strong>Ton téléphone en Bluetooth</strong> : sans Wi-Fi ni internet, depuis la page télécommande (Bluefy sur iPhone). Le PC demande « Autoriser ce téléphone ? » une seule fois. Case « Écrire ce texte sur le PC » pour taper à distance.</li>
+</ul><h3 class="pn-h pn-hc">Sécurité</h3><ul class="news pn-c">
+<li><strong>Pas à distance</strong> : écrire et toucher à tes fichiers, jamais depuis Discord ; rien quand le PC est verrouillé ; jamais dans les dossiers de Windows.</li>
+</ul></section>
 <section class="card pn"><h2>Rose 2.3.21 <span class="pn-date">5 décembre</span></h2><h3 class="pn-h pn-hc">Nouveautés</h3><ul class="news pn-c">
 <li><strong>Pomodoro à la voix</strong> : dis « Rose, mode concentration » (ou « lance une concentration », « mode travail ») pour démarrer une session de 25 minutes. « pomodoro » n'était pas reconnu à l'oral (mot que le modèle vocal français ne connaît pas) ; ces formules, oui.</li>
 <li><strong>Minuteur dans la barre d'état</strong> : le décompte de concentration s'affiche maintenant sous ton état, directement dans la barre en haut (plus de petite fenêtre qui flotte par-dessus tout).</li>
@@ -490,8 +499,8 @@ h1.sx::after{-webkit-text-fill-color:#ff2d6a;color:#ff2d6a;animation:sx-rgb2 3.2
     raf = requestAnimationFrame(sky);
     // texte du terminal
     var term = g.querySelector('.sx-term');
-    var TL = ['ROSE-OS v' + (window.ROSE_V || '2.3.21') + '  —  (c) 2026', '', 'Test mémoire ........ 640K OK', 'Chargement de ROSE .. OK',
-              'Canal ............... BÊTA SECRÈTE', 'Invitation .......... jeune rose ✓', 'Mise à jour ......... ' + (window.ROSE_V || '2.3.21'), '', '> acceder_a_la_beta'];
+    var TL = ['ROSE-OS v' + (window.ROSE_V || '2.3.23') + '  —  (c) 2026', '', 'Test mémoire ........ 640K OK', 'Chargement de ROSE .. OK',
+              'Canal ............... BÊTA SECRÈTE', 'Invitation .......... jeune rose ✓', 'Mise à jour ......... ' + (window.ROSE_V || '2.3.23'), '', '> acceder_a_la_beta'];
     var full = TL.join('\n'), n = 0, closed = false;
     var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'sx-enter da-keep'; btn.textContent = '[ ENTRER DANS LA BÊTA ]';
     var hint = document.createElement('span'); hint.className = 'sx-hint'; hint.textContent = 'clique sur le bouton  ▶';
